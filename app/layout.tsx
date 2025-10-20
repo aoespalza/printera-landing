@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     title: "PrinTera — imprime sin límites",
     description:
       "Impresión empresarial sin fricción: equipos, soporte y suministros incluidos. Sin depreciación.",
-    url: "https://tu-dominio.com",
+    url: "https://www.fotocopiadoras.com.co",
     siteName: "PrinTera",
     images: [{ url: "/og.png", width: 1200, height: 630 }],
     locale: "es_CO",
